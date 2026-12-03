@@ -9,7 +9,7 @@
 const PROVIDERS: Record<string, string[]> = {
 	gmail: ["com"],
 	googlemail: ["com"],
-	hotmail: ["com", "nl", "co.uk", "fr", "de", "it", "es", "be", "ca", "no", "dk", "se", "fi", "gr", "ch", "at", "com.br", "com.ar", "com.mx", "co.jp", "com.au", "co.nz", "co.za", "co.th", "com.tr", "cl"],
+	hotmail: ["com", "nl", "co.uk", "fr", "de", "it", "es", "be", "hu", "cz", "sk", "pt", "lt", "lv", "ee", "ca", "no", "dk", "se", "fi", "gr", "ch", "at", "com.br", "com.ar", "com.mx", "co.jp", "com.au", "co.nz", "co.za", "co.th", "com.tr", "cl"],
 	outlook: ["com", "fr", "de", "es", "it", "be", "pt", "hu", "dk", "at", "ie", "cz", "sk", "lv", "jp", "kr", "sa", "sg", "ph", "cl", "com.br", "com.ar", "com.au", "co.nz", "co.th", "co.il", "com.gr", "com.tr", "com.vn"],
 	live: ["com", "nl", "fr", "be", "de", "it", "co.uk", "ca", "at", "ch", "ie", "se", "dk", "no", "fi", "jp", "ru", "com.au", "com.mx", "com.ar", "com.pt"],
 	msn: ["com"],

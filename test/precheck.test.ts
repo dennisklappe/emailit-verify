@@ -51,7 +51,7 @@ describe("typoPrecheck passes", () => {
 		"a@ziggo.com", "a@hot.com", "a@yahoo.fr", "a@gmailer.com", "a@mailgun.com",
 		"a@schakel.io", "a@hitify.nl", "a@klappe.dev", "a@treingeldterug.nl", "a@mymail.com", "a@gmaily.io",
 		"a@yahoo.com.br", "a@yahoo.com.mx", "a@yahoo.ca", "a@yahoo.no", "a@yahoo.com.tw", "a@hotmail.ca", "a@hotmail.no",
-		"a@outlook.pt", "a@outlook.hu", "a@live.ca",
+		"a@outlook.pt", "a@outlook.hu", "a@live.ca", "a@hotmail.hu",
 		"a@ymail.com", "a@rocketmail.com", "a@mail.de", "a@web.de", "a@gmx.de", "a@gmx.net", "a@t-online.de",
 		"a@aol.com", "a@me.com", "a@hotmail.dk", "a@outlook.at", "a@googlemail.de", "a@telenet.be", "a@planet.nl",
 	];
