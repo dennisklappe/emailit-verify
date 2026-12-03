@@ -23,8 +23,23 @@ const PROVIDERS: Record<string, string[]> = {
 /** Providers whose label with any other TLD is treated as a typo (big, unambiguous brands). */
 const TLD_RULE = new Set(["gmail", "googlemail", "hotmail", "outlook", "yahoo", "icloud"]);
 
-/** Labels one edit away from a popular label that are real, different services. */
-const LOOKALIKE_ALLOW = new Set(["email.com", "gmx.com"]);
+/**
+ * Real mail domains that are never a typo, even when they sit one edit away from a popular label
+ * (ymail.com is Yahoo's own domain, not a gmail.com typo). Checked before any fuzzy rule.
+ */
+const LOOKALIKE_ALLOW = new Set([
+	"email.com", "gmx.com", "ymail.com", "rocketmail.com", "aol.com", "aim.com", "me.com", "mac.com",
+	"mail.com", "mail.de", "web.de", "gmx.de", "gmx.net", "gmx.at", "gmx.ch", "t-online.de", "freenet.de",
+	"posteo.de", "mailbox.org", "online.de", "arcor.de", "vodafone.de", "outlook.dk", "hotmail.dk", "hotmail.se",
+	"protonmail.com", "proton.me", "pm.me", "tutanota.com", "tuta.io", "zoho.com", "yandex.com", "yandex.ru",
+	"mail.ru", "inbox.ru", "list.ru", "bk.ru", "seznam.cz", "wp.pl", "o2.pl", "onet.pl", "interia.pl",
+	"libero.it", "virgilio.it", "tiscali.it", "orange.fr", "free.fr", "laposte.net", "sfr.fr", "wanadoo.fr",
+	"telenet.be", "skynet.be", "proximus.be", "planet.nl", "xs4all.nl", "hetnet.nl", "chello.nl", "zonnet.nl",
+	"casema.nl", "upcmail.nl", "quicknet.nl", "tele2.nl", "kpnplanet.nl", "btinternet.com", "sky.com",
+	"virginmedia.com", "comcast.net", "verizon.net", "att.net", "bluewin.ch", "sunrise.ch", "fastmail.com",
+	"hey.com", "qq.com", "163.com", "naver.com", "daum.net", "yahoo.co.jp", "docomo.ne.jp", "icloud.com",
+	"live.dk", "live.se", "live.no", "outlook.at", "hotmail.at", "msn.nl", "googlemail.de",
+]);
 
 /** Explicit misspellings. */
 const EXPLICIT: Record<string, string> = {
